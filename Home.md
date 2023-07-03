@@ -1,1 +1,1 @@
-Welcome to the Gerenciamento wiki!
+Bem-vindo à wiki Gerenciamento!
